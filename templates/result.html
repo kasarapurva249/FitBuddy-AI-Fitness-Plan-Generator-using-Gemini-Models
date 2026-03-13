@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>FitBuddy - Workout Plan</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<h1>Your Personalized Workout Plan</h1>
+
+<h2>Hello {{ name }} 👋</h2>
+
+<div class="plan-box">
+
+<h3>7 Day Workout Plan</h3>
+
+<pre>
+{{ plan }}
+</pre>
+
+</div>
+
+<div class="tip-box">
+
+<h3>Nutrition / Recovery Tip</h3>
+
+<p>{{ tip }}</p>
+
+</div>
+
+<hr>
+
+<h3>Update Your Plan</h3>
+
+<form action="/update-plan" method="post">
+
+<input type="hidden" name="user_id" value="{{ user_id }}">
+<input type="hidden" id="user_id" value="{{ user_id }}">
+
+<textarea id="feedback" placeholder="Suggest improvements"></textarea>
+
+<button onclick="submitFeedback()">Update Plan</button>
+
+<textarea name="feedback" placeholder="Example: Add more cardio or include rest day" required></textarea>
+
+<br><br>
+
+<button type="submit">Update Plan</button>
+
+</form>
+
+</body>
+</html>

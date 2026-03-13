@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>FitBuddy</title>
+<script src="/static/script.js"></script>
+</head>
+
+<body>
+
+<h1>FitBuddy Workout Planner</h1>
+
+<form onsubmit="generatePlan(event)">
+
+<input id="name" placeholder="Name" required>
+
+<input id="age" type="number" placeholder="Age" required>
+
+<input id="weight" type="number" placeholder="Weight" required>
+
+<select id="goal">
+<option value="weight loss">Weight Loss</option>
+<option value="muscle gain">Muscle Gain</option>
+<option value="general fitness">General Fitness</option>
+</select>
+
+<select id="intensity">
+<option value="low">Low</option>
+<option value="medium">Medium</option>
+<option value="high">High</option>
+</select>
+
+<button type="submit">Generate Plan</button>
+
+</form>
+
+<h2>Workout Plan</h2>
+
+<pre id="planResult"></pre>
+
+<h2>Nutrition Tip</h2>
+
+<p id="tipResult"></p>
+
+</body>
+
+</html>
